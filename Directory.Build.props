@@ -1,0 +1,6 @@
+<Project>
+  <!-- Record source paths as /_/... in builds, so a published exe doesn't contain the builder's local folders. -->
+  <PropertyGroup>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)'))=/_/</PathMap>
+  </PropertyGroup>
+</Project>

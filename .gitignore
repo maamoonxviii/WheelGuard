@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+dist/
+TestResults/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+*.swp
+.env

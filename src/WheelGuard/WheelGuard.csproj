@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>WheelGuard</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>WheelGuard</Product>
+    <Description>Filters scroll-wheel bounce from worn mouse encoders.</Description>
+
+    <!-- Publish: framework-dependent single-file exe (needs the .NET 8 Desktop Runtime). -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WheelGuard.Core\WheelGuard.Core.csproj" />
+  </ItemGroup>
+
+</Project>
